@@ -47,28 +47,82 @@ public class MainFrame extends JFrame {
         /*JPanel mainPanel = new JPanel(new BorderLayout());*/
 
         JPanel topPanel = new JPanel();
-        topPanel.setLayout(new GridLayout(3,1));
 
+topPanel.setLayout(
+        new BoxLayout(
+                topPanel,
+                BoxLayout.Y_AXIS
+        )
+);
+
+        /* 
         JLabel title = new JLabel(
                 "CodeAlpha Java Programming Stock Trading Simulator",
                 SwingConstants.CENTER
         );
 
         title.setFont(new Font("Arial", Font.BOLD, 22));
+        Code replaced below
+        */
+       ImageIcon logo = new ImageIcon("assets/logo.png");
 
-        JLabel welcome = new JLabel(
-                "Welcome " + user.getName(),
-                SwingConstants.CENTER
-        );
+Image scaledLogo = logo.getImage().getScaledInstance(
+        45,
+        45,
+        Image.SCALE_SMOOTH
+);
 
-        balanceLabel = new JLabel(
-                "Current Balance: $" + user.getBalance(),
-                SwingConstants.CENTER
-        );
+JLabel logoLabel =
+        new JLabel(new ImageIcon(scaledLogo));
 
-        topPanel.add(title);
-        topPanel.add(welcome);
-        topPanel.add(balanceLabel);
+JLabel title = new JLabel(
+        "CodeAlpha Stock Trading Simulator"
+);
+
+title.setFont(new Font("Arial", Font.BOLD, 24));
+
+JPanel titlePanel = new JPanel(
+        new FlowLayout(FlowLayout.CENTER, 10, 5)
+);
+
+titlePanel.add(logoLabel);
+titlePanel.add(title);
+       /*code above is a new one */
+
+       JLabel welcome = new JLabel(
+        "Welcome " + user.getName()
+);
+
+welcome.setFont(
+        new Font("Arial", Font.BOLD, 18)
+);
+
+welcome.setAlignmentX(Component.CENTER_ALIGNMENT);
+
+       balanceLabel = new JLabel(
+        "Current Balance: $" +
+String.format("%,.2f", user.getBalance())
+);
+
+balanceLabel.setFont(
+        new Font("Arial", Font.BOLD, 18)
+);
+
+balanceLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
+
+        /*topPanel.add(title); replaced below*/
+        topPanel.add(Box.createVerticalStrut(5));
+       topPanel.add(titlePanel);
+
+topPanel.add(Box.createVerticalStrut(10));
+
+topPanel.add(welcome);
+
+topPanel.add(Box.createVerticalStrut(5));
+
+topPanel.add(balanceLabel);
+
+topPanel.add(Box.createVerticalStrut(10));
 
         mainPanel.add(topPanel, BorderLayout.NORTH);
 
@@ -144,10 +198,36 @@ refreshButton.setBackground(new Color(231, 76, 60));
 buyButton.setForeground(Color.WHITE);
 sellButton.setForeground(Color.WHITE);
 refreshButton.setForeground(Color.WHITE);
+/*Button border Radii */
+buyButton.setBorder(
+    BorderFactory.createEmptyBorder(10,20,10,20)
+);
 
+sellButton.setBorder(
+    BorderFactory.createEmptyBorder(10,20,10,20)
+);
+
+refreshButton.setBorder(
+    BorderFactory.createEmptyBorder(10,20,10,20)
+);
+
+
+buyButton.setCursor(
+    new Cursor(Cursor.HAND_CURSOR)
+);
+
+sellButton.setCursor(
+    new Cursor(Cursor.HAND_CURSOR)
+);
+
+refreshButton.setCursor(
+    new Cursor(Cursor.HAND_CURSOR)
+);
+/*Button border Radii */
 buyButton.setFocusPainted(false);
 sellButton.setFocusPainted(false);
 refreshButton.setFocusPainted(false);
+
 
 buyButton.setFont(new Font("Arial", Font.BOLD, 14));
 sellButton.setFont(new Font("Arial", Font.BOLD, 14));
@@ -203,9 +283,9 @@ refreshButton.setFont(new Font("Arial", Font.BOLD, 14));
         }
 
         balanceLabel.setText(
-                "Current Balance: $" +
-                        String.format("%.2f", user.getBalance())
-        );
+    "Current Balance: $" +
+    String.format("%,.2f", user.getBalance())
+);
     }
 
      private void buyStock() {

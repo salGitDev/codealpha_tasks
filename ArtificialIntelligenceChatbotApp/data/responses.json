@@ -1,0 +1,15 @@
+{
+  "hello": "Hello! Nice to meet you.",
+  "hi": "Hello! How can I help you today?",
+  "java": "Java is a platform-independent high-level, object-oriented programming language used to build web applications, mobile applications, and enterprise software systems.",
+  "oop": "OOP means Object-Oriented Programming.",
+  "inheritance": "Inheritance allows one class to acquire properties from another class.",
+  "polymorphism": "Polymorphism allows objects to take multiple forms.",
+  "encapsulation": "Encapsulation protects data by wrapping it inside classes.",
+  "abstraction": "Abstraction hides implementation details from users.",
+  "who created java": "Java was created by James Gosling.",
+  "what is ai": "Artificial Intelligence enables machines to simulate human intelligence.",
+  "machine learning": "Machine learning allows systems to learn from data.",
+  "bye": "Goodbye! Have a nice day.",
+  "default": "Sorry, I do not understand that yet."
+}
