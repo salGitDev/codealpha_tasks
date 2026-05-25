@@ -1,7 +1,5 @@
 # TASK 2: Stock Trading Platform
 
-## Repository Name
-`StockTradingApp`
 
 ## Student Name
 Ibrahim Salieu Kamara 🌍

@@ -1,3 +1,38 @@
+# TASK 1: Student Grade Tracker
+
+## Student Name
+Ibrahim Salieu Kamara 🌍
+
+---
+
+# Table of Contents
+
+1. Project Overview
+2. Java Source Code
+3. Conclusion
+
+---
+
+# Project Overview
+
+The Student Grade Tracker is a Java console application developed to manage and analyze student grades. <br> 
+The application allows users to enter student names and grades, calculate the class average, identify <br>
+the highest and lowest grades, and display the students associated with those grades.
+
+This project demonstrates the practical use of:
+- Arrays
+- Loops
+- Methods
+- User input handling
+- String manipulation
+- Conditional statements
+- Data processing techniques
+
+---
+
+# Java Source Code
+
+```java
 import java.util.Scanner; 
 // Imports Scanner so we can take input from keyboard
 
@@ -89,7 +124,7 @@ public class GradeTracker {
         // Show lowest grade + student name
 
         scanner.close(); 
-        // Close scanner (good practice)
+        // Close scanner as good programming practice
 
     }
 
@@ -142,3 +177,13 @@ public class GradeTracker {
         // Return lowest value
     }
 }
+```
+
+---
+
+# Conclusion
+
+This project successfully demonstrates how Java can be used to collect, process, <br> 
+and analyze student records using arrays, loops, methods, and conditional logic. <br>
+The application also highlights clean code structure, modular programming, and <br>
+user-friendly interaction in software development.

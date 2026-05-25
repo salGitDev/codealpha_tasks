@@ -93,8 +93,6 @@ were developed to strengthen backend, frontend, and AI-related concepts.
 ## Project Name
 Student Grade Tracker
 
-## Repository Name
-`CodeAlpha_StudentGradeTracker`
 
 ---
 
