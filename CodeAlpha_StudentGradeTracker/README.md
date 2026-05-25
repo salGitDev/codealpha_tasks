@@ -1,8 +1,5 @@
 # TASK 1: Student Grade Tracker
 
-## Student Name
-Ibrahim Salieu Kamara 🌍
-
 ---
 
 # Table of Contents

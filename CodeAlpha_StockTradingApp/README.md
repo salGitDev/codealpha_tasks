@@ -1,9 +1,5 @@
 # TASK 2: Stock Trading Platform
 
-
-## Student Name
-Ibrahim Salieu Kamara 🌍
-
 ---
 
 # Table of Contents

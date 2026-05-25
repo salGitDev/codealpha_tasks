@@ -3,9 +3,7 @@
 ## Project Name
 Artificial Intelligence Chatbot Application
 
-## Student Name
-Ibrahim Salieu Kamara 🌍
- 
+
 ---
 
 # Table of Contents

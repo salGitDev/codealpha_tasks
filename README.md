@@ -45,10 +45,10 @@ were developed to strengthen backend, frontend, and AI-related concepts.
 # Technologies Used
 
 ## Programming Languages
-- Java
-- HTML
-- CSS
-- JavaScript
+- Java 83%
+- JavaScript 6.3%
+- CSS 5.7%
+- HTML 4.6%
 
 ---
 
@@ -91,8 +91,7 @@ were developed to strengthen backend, frontend, and AI-related concepts.
 # Task 1 Student Grade Tracker
 
 ## Project Name
-Student Grade Tracker
-
+CodeAlpha_StudentGradeTracker
 
 ---
 
@@ -135,10 +134,7 @@ The application allows users to
 # Task 2 Stock Trading Platform
 
 ## Project Name
-Stock Trading Platform
-
-## Repository Name
-`StockTradingApp`
+CodeAlpha_StockTradingApp
 
 ---
 
@@ -201,10 +197,7 @@ The platform allows users to
 # Task 3 Artificial Intelligence Chatbot
 
 ## Project Name
-Artificial Intelligence Chatbot
-
-## Repository Name
-`ArtificialIntelligenceChatbotApp`
+`CodeAlpha_ArtificialIntelligenceChatbotApp`
 
 ---
 
