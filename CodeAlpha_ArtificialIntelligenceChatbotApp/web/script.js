@@ -96,29 +96,3 @@ function formatBotResponse(text){
 
 
 
-/*
-function getBotResponse(message){
-
-    const text = message.toLowerCase();
-
-    if(text.includes("hello") || text.includes("hi")){
-        return "Bot: Hello! Nice to meet you.";
-    }
-
-    else if(text.includes("java")){
-        return "Bot: Java is an object-oriented programming language.";
-    }
-
-    else if(text.includes("oop")){
-        return "Bot: OOP means Object-Oriented Programming.";
-    }
-
-    else if(text.includes("bye")){
-        return "Bot: Goodbye!";
-    }
-
-    else{
-        return "Bot: Sorry, I do not understand that yet.";
-    }
-}
-    */
